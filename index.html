@@ -1,0 +1,37 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="charset" viewport="content-width=device-width, initial-scale:1.0">
+    <link rel="stylesheet" href="./src/styles/style.css">
+<header>
+    <nav>
+        <title>Binary to Decimal Converter</title>
+        <img src="./src/img/logo.png" alt="logo-foda-lek" id="logo-image">
+    </nav>
+</header>
+</head>
+<body>
+    <main>
+        <div id="boxes-content">
+            <div class="boxes">
+                <p class="titles">ENTRADA EM BINÁRIO</p>
+                <input id="input"
+                    placeholder="insira em binário"
+                    maxlength="8"
+                >
+            </div>
+            <div class="boxes">
+                <p class="titles">SAÍDA EM DECIMAL</p>
+                <p id="output"></p>
+            </div>
+        </div>
+        <div id="buttons-content">
+            <button id="btn-calcular" onClick="calcular();">CALCULAR</button>
+            <button id="btn-reset" onClick="reset();">RESET</button>
+        </div>
+    </main>
+</body>
+<footer>
+    <script src="./src/scripts/script.js"></script>
+</footer>
+</html>

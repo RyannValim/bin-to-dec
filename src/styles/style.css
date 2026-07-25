@@ -1,0 +1,115 @@
+/* For all items at first */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* Main content */
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Nav bar */
+#logo-image{
+    display: flex;
+    margin: 50px 0 75px 0;
+    justify-self: center;
+}
+
+/* Input/Output display */
+#boxes-content{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+#buttons-content{
+    margin: 40 0 0 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* Botão de calcular */
+#btn-calcular{
+    width: 300px;
+    height: 80px;
+    background-color: #FFF7B7;
+    border: 1px solid #BAA608;
+    border-radius: 5px;
+    color: #585858;
+    font-size: 44px;
+    font-weight: bold;
+}
+#btn-calcular:hover{
+    background-color: #fffcd8;
+}
+
+/* Botão de resetar */
+#btn-reset{
+    width: 300px;
+    height: 80px;
+    background-color: #FFF7B7;
+    border: 1px solid #BAA608;
+    border-radius: 5px;
+    color: #585858;
+    font-size: 44px;
+    font-weight: bold;
+}
+#btn-reset:hover{
+    background-color: #fffcd8;
+}
+
+/* Input display */
+#input{
+    width: 50%;
+    height: 30%;
+    border: 1px solid #BAA608;
+    background-color: #FFFDED;
+    border-radius: 10px;
+    font-size: 52px;
+    text-align: center;
+}
+#input:hover{
+    background-color: #faf7df;
+}
+
+/* Output display */
+#output{
+    width: 50%;
+    height: 30%;
+    border: 1px solid #BAA608;
+    background-color: #FFFDED;
+    border-radius: 10px;
+    padding: 0 0 0 20;
+    font-size: 52px;
+    align-content: center;
+    text-align: center;
+}
+#output:hover{
+    background-color: #faf7df;
+}
+
+/* Classe das caixas de entrada e saída */
+.boxes{
+    display: flex;
+    flex-direction: column;
+    width: 1000px;
+    height: 600px;
+    background-color: #FFFDED;
+    border: 5px solid #BAA608;
+    border-radius: 10px;
+    padding: 75 0 100 0;
+    align-items: center;
+}
+
+/* Classe dos títulos de entrada e saída */
+.titles{
+    color: #000000;
+    font-weight: bold;
+    font-size: 48px;
+    padding: 0 0 100 0;
+}
